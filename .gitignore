@@ -1,0 +1,13 @@
+# Solo se publica lo que usa la página
+/*
+!/.gitignore
+!/index.html
+!/img/
+/img/alta/
+/img/*.md
+/img/compartir.webp
+/img/leon-antes.webp
+/img/leon-despues.webp
+/img/leon-reflejo-hexagonos.webp
+/img/recorte-leon-plata.*
+/img/taller-hexagonos.webp
