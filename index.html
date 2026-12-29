@@ -87,6 +87,7 @@
       .process-number small{display:none}.step-nav{padding-right:0}.step-nav button{white-space:nowrap;font-size:13px}
       .footer{display:grid;gap:18px;justify-items:start}.footer p{font-size:12px;max-width:none;text-align:left}
     }
+    legend .examples{margin-left:8px;font-weight:400;opacity:.72}.more-colors{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-size:14px;font-weight:600;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:6px}
   </style>
 </head>
 <body>
@@ -152,14 +153,14 @@
         <div class="config-readout"><output id="wrap-readout" aria-live="polite" aria-atomic="true">Rojo intenso / Brillante</output><span>El León como lienzo.<br>Tu vehículo, el siguiente.</span></div>
         <p class="config-note" id="config-note">Simulación de color y reflejos. Colores de ejemplo. Confirma con el taller los disponibles.</p><p class="asset-warning" id="asset-warning" hidden>La vista previa no está disponible. Puedes elegir tu combinación y enviarla por WhatsApp.</p>
       </div><div class="config-panel">
-        <fieldset><legend>Color</legend><div class="swatches" id="color-options">
+        <fieldset><legend>Color <span class="examples">Algunos ejemplos</span></legend><div class="swatches" id="color-options">
           <button type="button" class="swatch" style="--swatch:#d92832" data-color="Rojo intenso" data-hex="#d3202b" aria-label="Rojo intenso" aria-pressed="true"></button>
           <button type="button" class="swatch" style="--swatch:#24262a" data-color="Negro" data-hex="#1f2125" aria-label="Negro" aria-pressed="false"></button>
           <button type="button" class="swatch" style="--swatch:#929a9f;--check:#111" data-color="Gris acero" data-hex="#8f989e" aria-label="Gris acero" aria-pressed="false"></button>
           <button type="button" class="swatch" style="--swatch:#e8e6db;--check:#111" data-color="Blanco perla" data-hex="#f2efe6" aria-label="Blanco perla" aria-pressed="false"></button>
           <button type="button" class="swatch" style="--swatch:#265db5" data-color="Azul eléctrico" data-hex="#1f5fd0" aria-label="Azul eléctrico" aria-pressed="false"></button>
           <button type="button" class="swatch" style="--swatch:#55735c" data-color="Verde olivo" data-hex="#56704a" aria-label="Verde olivo" aria-pressed="false"></button>
-        </div></fieldset>
+        </div><a class="more-colors" href="https://wa.me/524444432422?text=Hola%20TuningWraps%2C%20busco%20un%20color%20que%20no%20vi%20en%20la%20p%C3%A1gina%20para%20el%20wrap%20de%20mi%20auto.%20%C2%BFQu%C3%A9%20opciones%20manejan%3F" target="_blank" rel="noopener noreferrer">¿Buscas otro color?</a></fieldset>
         <fieldset><legend>Acabado</legend><div class="choices" id="finish-options"><button type="button" class="choice" data-finish="mate" aria-pressed="false">Mate</button><button type="button" class="choice" data-finish="brillante" aria-pressed="true">Brillante</button><button type="button" class="choice" data-finish="satinado" aria-pressed="false">Satinado</button><button type="button" class="choice" data-finish="cromo" aria-pressed="false">Cromo</button></div><p class="finish-note" id="finish-note">Reflejos definidos. La luz corre limpia sobre el color.</p></fieldset>
         <fieldset><legend><label for="vehicle">¿Para qué vehículo?</label></legend><select class="vehicle-select" id="vehicle"><option value="auto">Auto</option><option value="SUV">SUV</option><option value="pickup">Pickup</option><option value="moto">Moto</option></select></fieldset>
         <a id="wrap-quote" class="btn" href="https://wa.me/524444432422?text=Hola%20TuningWraps%2C%20quiero%20cotizar%20un%20full%20wrap%20brillante%20color%20Rojo%20intenso%20para%20mi%20auto." target="_blank" rel="noopener noreferrer">Cotizar este wrap <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg></a>
